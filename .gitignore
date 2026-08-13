@@ -1,0 +1,9 @@
+# Research papers are local reading material by default.
+*.pdf
+
+# Temporary files produced while preparing GitHub Issue bodies/checkpoints.
+.tmp/
+*.tmp
+
+# Common local extraction output.
+*.txt
